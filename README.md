@@ -164,9 +164,9 @@ Created by **[Your Name / Team Name]**.
 
 | Character | Asset pack | Artist | License |
 |---|---|---|---|
-| Knight | [Heavy Knight](https://jahnu.itch.io/heavy-knight-64-64) | Art by Jahnu | Free for personal and commercial games; modification allowed. No redistribution or resale of the asset files; no NFT, AI dataset, or crypto use. |
+| Warrior | [Heavy Knight](https://jahnu.itch.io/heavy-knight-64-64) | Art by Jahnu | Free for personal and commercial games; modification allowed. No redistribution or resale of the asset files; no NFT, AI dataset, or crypto use. |
 | Samurai | [Martial Hero](https://luizmelo.itch.io/martial-hero) | [LuizMelo](https://luizmelo.itch.io) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Warrior | [Fantasy Knight](https://aamatniekss.itch.io/fantasy-knight-free-pixelart-animated-character) | [aamatniekss](https://aamatniekss.itch.io) | Free for free and commercial projects; modification allowed. No redistribution or resale of the assets on their own; no NFT or AI creation use. |
+| Knight | [Fantasy Knight](https://aamatniekss.itch.io/fantasy-knight-free-pixelart-animated-character) | [aamatniekss](https://aamatniekss.itch.io) | Free for free and commercial projects; modification allowed. No redistribution or resale of the assets on their own; no NFT or AI creation use. |
 
 Thank you to these artists for their work. The sprites remain subject to their creators' terms, separate from any license applied to this project's code.
 
