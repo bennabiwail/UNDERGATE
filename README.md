@@ -170,6 +170,10 @@ Created by **[Your Name / Team Name]**.
 
 Thank you to these artists for their work. The sprites remain subject to their creators' terms, separate from any license applied to this project's code.
 
+## Audio
+
+Audio from Pixabay, used under the Pixabay Content License. Attribution is not required but appreciated. The audio files may not be sold or redistributed on a standalone basis.
+
 ### Other Assets
 
 Add credits and links for any other third-party sprites, sound effects, fonts, or assets used in the project before publishing the repository.
