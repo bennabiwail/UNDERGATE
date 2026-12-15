@@ -1,4 +1,4 @@
-# Dungeon Action Game
+# # UNDERGATE
 
 A 2D action-adventure game prototype built with **Phaser 4**, **TypeScript**, and **Vite**. Fight through dangerous dungeon rooms, choose upgrades, master your combat abilities, and face a multi-phase boss.
 
