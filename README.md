@@ -46,13 +46,13 @@ Install the following before running the project:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+   git clone https://github.com/bennabiwail/UNDERGATE.git
    ```
 
 2. Open the project directory. In this project, the application files are inside `game/`:
 
    ```bash
-   cd YOUR-REPOSITORY/game
+   cd UNDERGATE/game
    ```
 
 3. Install dependencies:
@@ -158,7 +158,7 @@ Contributions, suggestions, and bug reports are welcome.
 
 ## Credits
 
-Created by **[Your Name / Team Name]**.
+Created by **[BRNNABI WAIL/ ORVEX]**.
 
 ### Character Sprites
 
