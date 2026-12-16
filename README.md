@@ -2,7 +2,6 @@
 
 A 2D action-adventure game prototype built with **Phaser 4**, **TypeScript**, and **Vite**. Fight through dangerous dungeon rooms, choose upgrades, master your combat abilities, and face a multi-phase boss.
 
-> **Project name:** Replace “Dungeon Action Game” with your final game title if it has a different name.
 
 ## Overview
 
@@ -176,7 +175,7 @@ Audio from Pixabay https://pixabay.com/music/search/game%20background%20dark%20f
 
 ### Other Assets
 
-Add credits and links for any other third-party sprites, sound effects, fonts, or assets used in the project before publishing the repository.
+No additional third-party assets are currently used.
 
 ## License
 
